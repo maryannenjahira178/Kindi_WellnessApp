@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">Kindi_WellnessApp</string>
+    <string name="health_and_wellness">Health and Wellness</string>
+    <string name="healthy_recipes">Healthy Recipes</string>
+    <string name="healthy_recipes_content">
+        Healthy Recipes.\n\n1.
+        Fruit Salad\nA mix of fresh fruits like bananas,apples and oranges.\n\n2.
+        Grilled Chicken\nLow-Fat grilled chicken served with vegetables.\n\n3.
+        Vegetables Stir Fry\nCarrots, broccoli and pepper cooked lightly.\n\n4.
+        Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+        Avocado Toast\nWhole grain bread topped with avocado.\n\n6.
+        Boiled Egg\nRich in protein and easy to prepare.\n\n7.
+        Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8
+        Brown Rice and Beans\nHealthy and full fiber.\n\n9
+        Baked Fish\nFish baked with lemon and spices.\n\n10
+        Greek Yogurt with Honey\nGood for digestion and very nutritious.
+    </string>
+    <string name="nutrition_advice">Nutrition Advice</string>
+    <string name="nutrition_advice_content">
+        Nutrition Advice.\n\n1.
+        Eat whole foods first.
+        Focus on minimally processed foods—vegetables, fruits, whole grains, nuts, seeds, and lean proteins.\n\n2.
+        Balance your plate.
+        Aim for a mix of carbohydrates, protein, and healthy fats in each meal to keep energy stable.\n\n3.
+        Prioritize protein.
+        Include sources like eggs, beans, lentils, fish, chicken, or yogurt to support muscle and satiety.\n\n4.
+        Stay hydrated.
+        Drink enough water throughout the day; thirst is often mistaken for hunger.\n\n5.
+        Eat plenty of vegetables.
+        Try to fill half your plate with vegetables for fiber, vitamins, and minerals.\n\n6.
+        Choose healthy fats.
+        Include sources like avocados, olive oil, nuts, and seeds while limiting trans fats.\n\n7.
+        Limit added sugar.
+        Reduce sugary drinks, snacks, and desserts—these add calories without much nutrition.\n\n8
+        Watch portion sizes.
+        Even healthy foods can lead to excess intake if portions are too large.\n\n9
+        Don’t skip meals.
+        Regular meals help maintain energy levels and prevent overeating later.\n\n10
+    </string>
+    <string name="meditation">Meditation</string>
+    <string name="meditation_advice">
+        Meditation.\n\n1.
+        Start small.
+        Begin with just 5–10 minutes a day. Consistency matters more than duration.\n\n2.
+        Pick a quiet space.
+        Choose a place where you’re less likely to be interrupted.\n\n3.
+        Get comfortable.
+        Sit upright (chair or floor) but relaxed—no need for complicated positions.\n\n4
+        Focus on your breath.
+        Pay attention to the sensation of breathing in and out. This is your anchor.\n\n5.
+        Try guided meditation.
+        Apps like Headspace or Calm can help structure your sessions.\n\n6.
+        Be consistent.
+        Meditating daily—even briefly—builds the habit and benefits over time.\n\n7.
+    </string>
+    <string name="hydration_alert">Hydration Alert</string>
+    <string name="hydration_alert_advice">
+        Hydration Advice.\n\n1.
+        Set hydration reminders.\n\n2.
+        Use alarms or apps like WaterMinder or Plant Nanny to prompt you.
+        Follow a simple schedule.\n\n3.
+            Drink water:
+             After waking up
+            -Before each meal
+            -Mid-morning and mid-afternoon
+            -Before bed (small amount)
+        Carry a water bottle.\n\n4.
+        Keeping water nearby makes it much easier to drink consistently.
+        Eat water-rich foods.\n\n5.
+        Fruits and vegetables like watermelon, cucumber, and oranges help hydration.Drink a glass with every meal
+        This builds a consistent habit without thinking.
+
+    </string>
+</resources>
